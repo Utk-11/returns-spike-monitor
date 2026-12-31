@@ -1,0 +1,5 @@
+rule,problems_caught,problems_hidden,average_days_to_catch,slowest_days_to_catch,false_alarms_per_run,fewest_false_alarms,most_false_alarms
+Own history only,60,60,5.6,7,54.8,49,59
+"Against other brands, 3 extra a day",60,60,4.6,7,24.1,13,35
+"Against other brands, 5 extra a day (used)",60,60,5.5,7,3.6,0,8
+"Against other brands, 8 extra a day",60,60,7.1,9,0.2,0,2

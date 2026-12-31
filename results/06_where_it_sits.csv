@@ -1,0 +1,29 @@
+spike_id,brand,reason,split,segments_that_stand_out,segments_in_all,pct_of_deliveries,pct_of_extra,gap,which
+1,Brand 07,Size / fit,Style,4,16,29.8,93.6,63.8,"B07-TOP-1, B07-TOP-2, B07-TOP-4, B07-TOP-3"
+1,Brand 07,Size / fit,Category,1,2,60.1,95.8,35.7,Tops
+1,Brand 07,Size / fit,Size,3,4,79.9,95.5,15.6,"M, L, S"
+1,Brand 07,Size / fit,Pincode,1,60,2.2,6.3,4.1,P040
+1,Brand 07,Size / fit,Customer,2,2,100.0,100.0,0.0,"Repeat, New"
+1,Brand 07,Size / fit,Payment,2,2,100.0,100.0,0.0,"Prepaid, COD"
+1,Brand 07,Size / fit,Warehouse,4,4,99.9,99.9,0.0,"WH-West, WH-North, WH-South, WH-East"
+2,Brand 15,Wrong item,Warehouse,1,4,26.3,100.5,74.2,WH-East
+2,Brand 15,Wrong item,Pincode,7,60,12.8,61.6,48.8,"P033, P038, P034, P032, P037, P036, P040"
+2,Brand 15,Wrong item,Style,7,16,45.5,62.7,17.2,"B15-KUR-7, B15-TOP-4, B15-TOP-7, B15-KUR-8, B15-TOP-3, B15-KUR-5, B15-TOP-6"
+2,Brand 15,Wrong item,Category,2,2,100.0,100.0,0.0,"Tops, Kurtas"
+2,Brand 15,Wrong item,Customer,2,2,100.0,100.0,0.0,"Repeat, New"
+2,Brand 15,Wrong item,Payment,2,2,100.0,100.0,0.0,"Prepaid, COD"
+2,Brand 15,Wrong item,Size,4,4,100.0,100.0,0.0,"M, XL, S, L"
+3,Brand 22,Wrong item,Pincode,3,60,15.8,95.9,80.1,"P047, P052, P048"
+3,Brand 22,Wrong item,Warehouse,1,4,34.4,99.3,64.9,WH-West
+3,Brand 22,Wrong item,Payment,1,2,49.6,97.0,47.4,COD
+3,Brand 22,Wrong item,Customer,1,2,78.7,100.3,21.6,Repeat
+3,Brand 22,Wrong item,Style,8,16,48.0,68.3,20.3,"B22-DRE-2, B22-FOO-4, B22-FOO-3, B22-DRE-4, B22-FOO-2, B22-DRE-8, B22-FOO-5, B22-DRE-5"
+3,Brand 22,Wrong item,Size,7,8,89.8,97.1,7.3,"M, UK 7, UK 8, UK 6, L, XL, UK 9"
+3,Brand 22,Wrong item,Category,2,2,100.0,100.0,0.0,"Footwear, Dresses"
+4,Brand 22,Size / fit,Style,3,16,16.3,50.9,34.6,"B22-DRE-1, B22-DRE-6, B22-FOO-7"
+4,Brand 22,Size / fit,Size,2,8,35.2,55.7,20.5,"UK 8, UK 7"
+4,Brand 22,Size / fit,Warehouse,2,4,51.7,59.4,7.7,"WH-South, WH-North"
+4,Brand 22,Size / fit,Pincode,0,60,0.0,0.0,0.0,
+4,Brand 22,Size / fit,Category,2,2,100.0,100.0,0.0,"Footwear, Dresses"
+4,Brand 22,Size / fit,Customer,2,2,100.0,100.0,0.0,"Repeat, New"
+4,Brand 22,Size / fit,Payment,2,2,100.0,100.0,0.0,"Prepaid, COD"

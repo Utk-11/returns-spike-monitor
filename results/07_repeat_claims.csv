@@ -1,0 +1,5 @@
+spike_id,brand,reason,accounts_in_all,returns_in_all,repeat_accounts,returns_from_repeat_accounts,pct_from_repeat_accounts,most_from_one_account
+1,Brand 07,Size / fit,910,911,0,0,0.0,2
+2,Brand 15,Wrong item,233,234,0,0,0.0,2
+3,Brand 22,Wrong item,34,200,16,182,91.0,19
+4,Brand 22,Size / fit,136,136,0,0,0.0,1

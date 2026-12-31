@@ -1,0 +1,5 @@
+spike_id,reason,compared_on,live_on,who,delivered_before,returned_before,delivered_after,returned_after,pct_before,pct_after
+1,Size / fit,Tops,2026-10-06,Brand 07,1391,393,2233,284,28.3,12.7
+1,Size / fit,Tops,2026-10-06,Other brands,8848,775,14840,1597,8.8,10.8
+2,Wrong item,WH-East,2026-11-16,Brand 15,524,222,488,5,42.4,1.0
+2,Wrong item,WH-East,2026-11-16,Other brands,10018,96,10017,94,1.0,0.9

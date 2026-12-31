@@ -1,0 +1,5 @@
+spike_id,brand,reason,category,warehouse,where_it_sits,likely_cause,fix,owner,evidence_sent,agreed_on,live_on,status
+1,Brand 07,Size / fit,Tops,,"Four tops: B07-TOP-1, 2, 3 and 4",Wrong size chart on the product pages,Correct the size chart on all four pages,Brand 07 catalogue team,2026-09-26,2026-09-29,2026-10-06,Fixed
+2,Brand 15,Wrong item,,WH-East,"One warehouse: WH-East",Brand 15 bins mixed up at WH-East,Relabel the bins and scan every item at packing,WH-East operations,2026-11-11,2026-11-12,2026-11-16,Fixed
+3,Brand 22,Wrong item,,,"Three pincodes: P047, P048 and P052, all cash on delivery",False claims from 16 accounts,Cash on delivery off for these accounts and item checked at pickup before the refund,Risk team,2026-12-02,2026-12-03,2026-12-06,"Live, too early to judge"
+4,Brand 22,Size / fit,,,No clear pattern,Probably chance,None yet. Check again after a week,Returns analyst,,,,Watching
