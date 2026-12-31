@@ -15,6 +15,18 @@
 - Those four had 123 fit returns against 321 deliveries this week (38%, when about 10% is usual). Your other 12 styles are normal (13%, against 12%).
 - It is the same in all four warehouses, for cash on delivery and prepaid, and for new and repeat customers. So it isn't packing, delivery or a few customers.
 
+```mermaid
+%%{init: {"xyChart": {"width": 760, "height": 340}, "themeVariables": {"xyChart": {"plotColorPalette": "#f47230, #9c9c9c"}}}}%%
+xychart-beta
+    title "Size and fit returns by style, 20 to 26 Sep"
+    x-axis ["B07-TOP-1", "B07-TOP-2", "B07-TOP-3", "B07-TOP-4", "Other 12 styles"]
+    y-axis "Return %" 0 --> 50
+    bar [45, 43, 30, 36, 13]
+    bar [11, 8, 11, 9, 12]
+```
+
+The whole bar is this week. The grey part is what is usual, so the orange part is the extra.
+
 | Style | Delivered this week | Fit returns this week | Return % | Usual % |
 |---|---|---|---|---|
 | B07-TOP-1 | 85 | 38 | 45% | 11% |

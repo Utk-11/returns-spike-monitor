@@ -4,6 +4,19 @@ Online stores often look at return rates once a month. By then, a wrong size cha
 
 **The data is synthetic.** `generate_data.py` makes up five months of delivered orders and returns for a fashion store with 30 brands. No real company's data is used. Three problems are hidden in the data for the analysis to find, plus a festive sale that looks like a problem but isn't one.
 
+```mermaid
+%%{init: {"xyChart": {"width": 900, "height": 380, "xAxis": {"labelFontSize": 13}}, "themeVariables": {"xyChart": {"plotColorPalette": "#257de0, #9c9c9c, #f47230"}}}}%%
+xychart-beta
+    title "Brand 07: size and fit returns in the last 7 days, checked weekly"
+    x-axis ["1 Sep", "8 Sep", "15 Sep", "22 Sep", "29 Sep", "6 Oct", "13 Oct", "20 Oct", "27 Oct", "3 Nov", "10 Nov", "17 Nov", "24 Nov", "1 Dec", "8 Dec"]
+    y-axis "Return %" 0 --> 30
+    line [11.7, 10.6, 12.3, 11.2, 22.5, 21.0, 11.1, 18.5, 15.4, 11.8, 12.0, 10.2, 10.7, 11.7, 12.1]
+    line [11.7, 11.5, 11.5, 10.9, 10.7, 10.9, 7.9, 17.9, 13.8, 11.6, 11.7, 12.3, 11.6, 11.6, 11.0]
+    line [14.8, 14.7, 14.6, 13.8, 13.8, 13.9, 9.5, 20.9, 16.9, 14.8, 14.8, 15.4, 14.7, 14.8, 14.0]
+```
+
+Blue is Brand 07's return %, grey is what is usual for it, and orange is the level where a day gets flagged. The jump in late September is the wrong size chart. The rise in late October follows the festive sale: every brand went up, so the usual line rises too and nothing is flagged.
+
 ## What it found
 
 | | Result |
